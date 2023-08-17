@@ -5,3 +5,4 @@ This extension is intended to help EDK2 developers by providing EDK2 file awaren
 Content:
 
 [Index source code](https://github.com/intel/Edk2Code/wiki/Index-source-code)
+[Interface additions](https://github.com/intel/Edk2Code/wiki/Interface-additions)
