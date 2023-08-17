@@ -16,7 +16,7 @@ After you source code has been [indexed](https://github.com/intel/Edk2Code/wiki/
 
 ![image](https://github.com/intel/Edk2Code/assets/62723455/bbe1fff6-6cd0-4d4c-9ca2-0e7455cc8a50)
 
-### Outline tree:
+### Outline tree
 
 ![image](https://github.com/intel/Edk2Code/assets/62723455/adfa0eb8-a557-42c1-91c9-3432702bdd2d)
 
@@ -33,7 +33,7 @@ Start typing on the `LibraryClasses` section will show suggestions of libraries 
 
 This suggestions are based on DEC files in `Packages` section.
 
-### EDK2: Goto DSC Declaration
+### Goto DSC Declaration
 Right click on an anywhere in an INF file and select `EDK2: Goto DSC Declaration`
 
 ![image](https://github.com/intel/Edk2Code/assets/62723455/48366cd8-cc2f-4a74-b433-80cf6d75cd9c)
