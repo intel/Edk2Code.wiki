@@ -1,6 +1,6 @@
 The extension supports two ways to parse your project. You only need to use one of these options:
 - [Build folder](https://github.com/intel/Edk2Code/wiki/_new#build-folder) (preferred)
-- [Parse DSC file](https://github.com/intel/Edk2Code/wiki/Index-source-code/_edit#parse-dsc-file)
+- [Parse DSC file](https://github.com/intel/Edk2Code/wiki/Index-source-code#parse-dsc-file)
 
 Build folder is the preferred way to parse your project. This is because it will get all the information required directly from your build folder.
 
