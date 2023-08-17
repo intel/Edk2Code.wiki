@@ -1,0 +1,64 @@
+# Interface
+## Status bar
+When you open a file in the editor, you will see in the status bar a warning if the file you are looking has been compiled or not:
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/6eb1bd71-0614-4157-894e-3e3d471166a7)
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/32e9f8c3-d819-43b6-9c45-4b4eab10900e)
+
+The following commands are expected to work only on files that have been used in compilation.
+
+# EDK2 language support
+After you source code has been [indexed](https://github.com/intel/Edk2Code/wiki/Index-source-code) you will see some of the features of using Edk2Code extension
+
+## INF files
+### Inf files will show syntax highlight:
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/bbe1fff6-6cd0-4d4c-9ca2-0e7455cc8a50)
+
+### Outline tree:
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/adfa0eb8-a557-42c1-91c9-3432702bdd2d)
+
+### Source goto definition
+Right click on a source file name and then select `Go To Definition` (F12)
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/2c56a8fe-7dfa-4402-a925-be153362bb38)
+
+This will open the source file selected. This also works for `LibraryClasses`, `Pcd` and `Packages`
+
+### LibraryClasses Auto completion
+Start typing on the `LibraryClasses` section will show suggestions of libraries that can be included in that INF file:
+![image](https://github.com/intel/Edk2Code/assets/62723455/f3db3e07-8af8-476b-a147-49ccee8f1a58)
+
+This suggestions are based on DEC files in `Packages` section.
+
+### EDK2: Goto DSC Declaration
+Right click on an anywhere in an INF file and select `EDK2: Goto DSC Declaration`
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/48366cd8-cc2f-4a74-b433-80cf6d75cd9c)
+
+This will open the DSC file where this INF file was declared.
+
+### Library usage
+If the INF file is a library, right click and select `EDK2: Show Library usage`:
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/92a1543d-00a8-4ba7-b63a-799f523aae4d)
+
+This will show what modules are using your library:
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/7cf0e79d-f058-4236-9b58-53fcf8391fc2)
+
+### Show library tree
+
+If the selected INF is a library, right click and select `EDK: Show Library tree`:
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/6cbbbd7a-da49-4e3d-8053-76524410824c)
+
+You will see a list of modules using that library:
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/6b5f404e-29b3-4187-a054-c43606f9458c)
+
+After you select a module, you will see the selected library tree dependency:
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/ea645f0d-033d-41ce-a32a-5b11083b1757)
