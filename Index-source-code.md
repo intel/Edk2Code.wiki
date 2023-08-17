@@ -36,4 +36,28 @@ When process is completed you will see ready message in VSCODE status bar:
 
 # Parse DSC file
 
-WIP
+This method allows you to index your source code without compiling it. However, it requires more configuration.
+
+Execute command `EDK2: Rebuild index database`:
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/a4ca4469-7092-4bb8-8c3a-70b28307d456)
+
+And select `Reload from DSC file`:
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/fecb5af4-649f-43d4-a93e-861a524f87fa)
+
+Then select your main DSC file. After DSC file is parsed, you will see a window with the missing DEFINES. You need to populate as much as you can to get acurate results:
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/3006be05-3477-45cb-809e-59c4d232a32c)
+
+You can click the names of the definitions to see a search query and get examples on where the definition was used.
+
+You also could see some defines used in paths like:
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/76a3306f-8afb-47e1-89d4-e05ddb934c7c)
+
+Here you need to select a path in the select box so see some examples of the possible values of the missing definition:
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/8fefab49-f056-46c9-920c-7e73e52ebf86)
+
+Once you populate the DEFINE list, you can press ![image](https://github.com/intel/Edk2Code/assets/62723455/059a5a79-4d81-4e62-8380-514f9e00e8b7) button to parser the DSC file again. This time other missing definitions can appear. Continue with this until you are happy with the number of missing definitions. Then click ![image](https://github.com/intel/Edk2Code/assets/62723455/1278ba1e-2dbd-4699-8e7b-a6dd31553895) button and the full code indexing will start.
