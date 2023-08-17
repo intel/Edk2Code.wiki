@@ -62,3 +62,33 @@ You will see a list of modules using that library:
 After you select a module, you will see the selected library tree dependency:
 
 ![image](https://github.com/intel/Edk2Code/assets/62723455/ea645f0d-033d-41ce-a32a-5b11083b1757)
+
+## DSC Files
+
+### Syntax highlight
+[See](https://github.com/intel/Edk2Code/wiki/Interface-additions/_edit#inf-files-will-show-syntax-highlight)
+
+### Outline
+[See](https://github.com/intel/Edk2Code/wiki/Interface-additions/_edit#outline-tree)
+
+### Variable defines resolution
+DSC files will dimm source that hasn't been compiled based on DEFINES:
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/96b2017d-cd79-4b45-b15c-1cd9b75837b4)
+
+You can see the value of the defines if you hover your mouse over:
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/e160cf70-f650-4754-8939-e510aeed14f3)
+
+### Unused libraries
+You will see dimmed library definitions if those libraries were not found to be use by any module:
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/f7abbd1d-3836-42b8-8960-6dcd281ac5c9)
+
+In this example TimerLib was not used by any module during the compilation
+
+### Goto Definition
+Right click on a file path and select `Go to Definition` (F12) to open that file.
+
+### Goto DSC inclusion
+Right click and select `Go to DSC Inclusion` to see if this DSC file was included (`!Include`) in other DSC file.
