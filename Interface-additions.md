@@ -9,7 +9,9 @@ When you open a file in the editor, you will see in the status bar a warning if 
 The following commands are expected to work only on files that have been used in compilation.
 
 # EDK2 language support
-After you source code has been [indexed](https://github.com/intel/Edk2Code/wiki/Index-source-code) you will see some of the features of using Edk2Code extension
+After you source code has been indexed you will see some of the features of using Edk2Code extension
+> **⚠ IMPORTANT** Before continuing please index your code following this [instructions](https://github.com/intel/Edk2Code/wiki/Index-source-code) 
+
 
 ## INF files
 ### Inf files will show syntax highlight:
