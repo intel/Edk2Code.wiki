@@ -98,6 +98,7 @@ Right click and select `Go to DSC Inclusion` to see if this DSC file was include
 ## C files
 ### Call Hierarchy
 Right on a function name and select `Show Call Hierarchy`:
+
 ![image](https://github.com/intel/Edk2Code/assets/62723455/686a95c2-a935-47bb-a4a2-7a12b6c3366c)
 
 This will open the References view with the [call Hierarchy](https://devblogs.microsoft.com/cppblog/c-extension-in-vs-code-1-16-release-call-hierarchy-more/) of the selected function. Edk2Code extension will filter unused calls from the view.
