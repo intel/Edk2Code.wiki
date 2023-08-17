@@ -94,3 +94,22 @@ Right click on a file path and select `Go to Definition` (F12) to open that file
 
 ### Goto DSC inclusion
 Right click and select `Go to DSC Inclusion` to see if this DSC file was included (`!Include`) in other DSC file.
+
+## C files
+### Call Hierarchy
+Right on a function name and select `Show Call Hierarchy`:
+![image](https://github.com/intel/Edk2Code/assets/62723455/686a95c2-a935-47bb-a4a2-7a12b6c3366c)
+
+This will open the References view with the [call Hierarchy](https://devblogs.microsoft.com/cppblog/c-extension-in-vs-code-1-16-release-call-hierarchy-more/) of the selected function. Edk2Code extension will filter unused calls from the view.
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/7c5ed101-5926-41cb-9107-cd2da2350e63)
+
+### Go to INF
+When you are on a C file, Right click and select `Go to INF`:
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/79b5c67a-7514-4f9f-8f16-27dcae38ae07)
+
+This will open the .inf file that compiled that C file.
+
+### Go to Definition
+Right click on a C symbol (function, variable, etc) and select `EDK2: Go To Definition` to open the symbol definition. This differs from regular `Go to Definition` command provided by VSCODE as this will uses CSCOPE and compiled files to query the definitions. Sometimes it gives better results.
