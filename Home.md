@@ -1,5 +1,6 @@
 Welcome to the Edk2Code wiki!
 
+This extension is intended to help EDK2 developers by providing EDK2 file awareness to Visual Studio Code.
 
 Content:
 
