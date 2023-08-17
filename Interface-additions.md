@@ -8,6 +8,27 @@ When you open a file in the editor, you will see in the status bar a warning if 
 
 The following commands are expected to work only on files that have been used in compilation.
 
+## Global commands
+This commands are only accessible using the [command palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette) (⌨F1)
+
+### EDK2: Open library
+Will show a list of all the libraries compiled.
+
+### EDK2: Open Module
+Will show a list of all the modules compiled.
+
+### EDK2: Rebuild index database
+This will clean up the current source index and will create a new one. [See](https://github.com/intel/Edk2Code/wiki/Index-source-code).
+
+### EDK2: Reload index database
+This will use the previous index configuration and re index the files.
+
+### EDK2: Save build configuration file
+Will save a json file with the current configuration used to load the source index. Use this if you are switching between compilations and you don't want to reconfigure the extension each time.
+
+### EDK2: Load build configuration file
+Loads index configuration files generated with `EDK2: Save build configuration file`
+
 # EDK2 language support
 After you source code has been indexed you will see some of the features of using Edk2Code extension
 > **⚠ IMPORTANT** Before continuing please index your code following this [instructions](https://github.com/intel/Edk2Code/wiki/Index-source-code) 
