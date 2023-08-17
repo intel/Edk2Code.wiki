@@ -95,6 +95,14 @@ Right click on a file path and select `Go to Definition` (F12) to open that file
 ### Goto DSC inclusion
 Right click and select `Go to DSC Inclusion` to see if this DSC file was included (`!Include`) in other DSC file.
 
+## DEC
+
+### Syntax highlight
+[See](https://github.com/intel/Edk2Code/wiki/Interface-additions/_edit#inf-files-will-show-syntax-highlight)
+
+### Outline
+[See](https://github.com/intel/Edk2Code/wiki/Interface-additions/_edit#outline-tree)
+
 ## C files
 ### Call Hierarchy
 Right on a function name and select `Show Call Hierarchy`:
@@ -114,3 +122,13 @@ This will open the .inf file that compiled that C file.
 
 ### Go to Definition
 Right click on a C symbol (function, variable, etc) and select `EDK2: Go To Definition` to open the symbol definition. This differs from regular `Go to Definition` command provided by VSCODE as this will uses CSCOPE and compiled files to query the definitions. Sometimes it gives better results.
+
+## VFR
+
+### Syntax highlight
+[See](https://github.com/intel/Edk2Code/wiki/Interface-additions/_edit#inf-files-will-show-syntax-highlight)
+
+### Outline
+[See](https://github.com/intel/Edk2Code/wiki/Interface-additions/_edit#outline-tree)
+
+## ACPI
