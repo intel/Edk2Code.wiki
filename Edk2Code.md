@@ -1,0 +1,1 @@
+This extension is intended to help EDK2 developers by providing EDK2 file awareness to Visual Studio Code.
