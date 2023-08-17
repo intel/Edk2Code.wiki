@@ -89,10 +89,10 @@ After you select a module, you will see the selected library tree dependency:
 ## DSC Files
 
 ### Syntax highlight
-[See](https://github.com/intel/Edk2Code/wiki/Interface-additions/_edit#inf-files-will-show-syntax-highlight)
+[See](https://github.com/intel/Edk2Code/wiki/Functionality#inf-files-will-show-syntax-highlight)
 
 ### Outline
-[See](https://github.com/intel/Edk2Code/wiki/Interface-additions/_edit#outline-tree)
+[See](https://github.com/intel/Edk2Code/wiki/Functionality#outline-tree)
 
 ### Variable defines resolution
 DSC files will dimm source that hasn't been compiled based on DEFINES:
@@ -119,10 +119,10 @@ Right click and select `Go to DSC Inclusion` to see if this DSC file was include
 ## DEC
 
 ### Syntax highlight
-[See](https://github.com/intel/Edk2Code/wiki/Interface-additions/_edit#inf-files-will-show-syntax-highlight)
+[See](https://github.com/intel/Edk2Code/wiki/Functionality#inf-files-will-show-syntax-highlight)
 
 ### Outline
-[See](https://github.com/intel/Edk2Code/wiki/Interface-additions/_edit#outline-tree)
+[See](https://github.com/intel/Edk2Code/wiki/Functionality#outline-tree)
 
 ## C files
 ### Call Hierarchy
@@ -147,9 +147,9 @@ Right click on a C symbol (function, variable, etc) and select `EDK2: Go To Defi
 ## VFR
 
 ### Syntax highlight
-[See](https://github.com/intel/Edk2Code/wiki/Interface-additions/_edit#inf-files-will-show-syntax-highlight)
+[See](https://github.com/intel/Edk2Code/wiki/Functionality#inf-files-will-show-syntax-highlight)
 
 ### Outline
-[See](https://github.com/intel/Edk2Code/wiki/Interface-additions/_edit#outline-tree)
+[See](https://github.com/intel/Edk2Code/wiki/Functionality#outline-tree)
 
 ## ACPI
