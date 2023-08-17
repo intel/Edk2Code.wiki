@@ -1,6 +1,6 @@
 The extension supports two ways to parse your project. You only need to use one of these options:
 - [Build folder](https://github.com/intel/Edk2Code/wiki/_new#build-folder) (preferred)
-- Parse DSC file
+- [Parse DSC file](https://github.com/intel/Edk2Code/wiki/Index-source-code/_edit#parse-dsc-file)
 
 Build folder is the preferred way to parse your project. This is because it will get all the information required directly from your build folder.
 
@@ -33,3 +33,7 @@ Once a compilation is selected you will see a window with progress of the indexa
 When process is completed you will see ready message in VSCODE status bar:
 
 ![image](https://github.com/intel/Edk2Code/assets/62723455/c9d6feac-e201-4df9-8901-59ed40641948)
+
+# Parse DSC file
+
+WIP
