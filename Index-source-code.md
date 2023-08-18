@@ -6,9 +6,9 @@ Build folder is the preferred way to parse your project. This is because it will
 
 # Build folder
 
-First you need to have your project build using the build report and -Y COMPILE_INFO.
+First you need to have your project build using the build report and `-Y COMPILE_INFO`. You can check more information about EDK build process [here](https://github.com/tianocore/tianocore.github.io/wiki/Windows-systems#build)
 
-For example, if you want to build `EmulatorPkg` from EDK2 source, you will need the following command:
+For example, if you want to build `EmulatorPkg` from EDK2 source, your build command will look like this:
 
 `build -p EmulatorPkg\EmulatorPkg.dsc -t VS2019 -a IA32 -Y COMPILE_INFO -y BuildReport.log`
 
