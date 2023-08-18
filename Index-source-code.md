@@ -8,9 +8,15 @@ Build folder is the preferred way to parse your project. This is because it will
 
 First you need to have your project build using the build report and -Y COMPILE_INFO.
 
+For example, if you want to build `EmulatorPkg` from EDK2 source, you will need the following command:
+
 `build -p EmulatorPkg\EmulatorPkg.dsc -t VS2019 -a IA32 -Y COMPILE_INFO -y BuildReport.log`
 
 This will generate [compile information](https://github.com/tianocore/edk2/commit/4ad7ea9c842289aed6ed519f9fce33cf37cfc2a9) in your build folder.
+
+`-Y COMPILE_INFO -y BuildReport.log` will add to your build folder the `CompileInfo` folder:
+
+`x:\Edk2\Build\EmulatorIA32\DEBUG_VS2019\CompileInfo`
 
 Once your project is compiled you can start to index your source with command `EDK2: Rebuild index database`:
 
@@ -21,6 +27,8 @@ then select `Reload from BUILD data`:
 ![image](https://github.com/intel/Edk2Code/assets/62723455/a711a6fc-7a02-4531-ba35-740c90dabd0f)
 
 Select your `Build` folder and then select the compilation you want to index:
+
+`x:\Edk2\Build`
 
 ![image](https://github.com/intel/Edk2Code/assets/62723455/c34f1ce0-338b-4960-8ec4-6843a9a14ae7)
 
