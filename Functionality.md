@@ -153,3 +153,20 @@ Right click on a C symbol (function, variable, etc) and select `EDK2: Go To Defi
 [See](https://github.com/intel/Edk2Code/wiki/Functionality#outline-tree)
 
 ## ACPI
+
+### Syntax highlight
+[See](https://github.com/intel/Edk2Code/wiki/Functionality#inf-files-will-show-syntax-highlight)
+
+### Outline
+[See](https://github.com/intel/Edk2Code/wiki/Functionality#outline-tree)
+
+### Help
+Hover on keywords of your ASL code and you will see help extracted from ACPI specification (6.3)
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/441eb15f-3f9e-47f3-acb3-4ff26f021536)
+
+### Auto complete
+Start typing anywhere in your *.asl files and you will see autocomplete suggestions of ASL specification.
+
+![image](https://github.com/intel/Edk2Code/assets/62723455/2569cdfc-bf32-41f0-a9ce-aebd5aba5605)
+
