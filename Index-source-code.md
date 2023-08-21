@@ -69,3 +69,12 @@ Here you need to select a path in the select box so see some examples of the pos
 ![image](https://github.com/intel/Edk2Code/assets/62723455/8fefab49-f056-46c9-920c-7e73e52ebf86)
 
 Once you populate the DEFINE list, you can press ![image](https://github.com/intel/Edk2Code/assets/62723455/059a5a79-4d81-4e62-8380-514f9e00e8b7) button to parser the DSC file again. This time other missing definitions can appear. Continue with this until you are happy with the number of missing definitions. Then click ![image](https://github.com/intel/Edk2Code/assets/62723455/1278ba1e-2dbd-4699-8e7b-a6dd31553895) button and the full code indexing will start.
+
+# Files produced after parsing
+
+After parsing is completed, some files will be created in your base folder.
+
+## .ignore
+This is a list of all your the files in your source that were not used during compilation. The generation of this file can be disabled in the extension settings. This file is used by VSCODE to ignore unused files. You can toggle the use of .ignore file in search:
+
+![Search ignore](https://github.com/intel/Edk2Code/assets/62723455/d0485a5e-d53e-4a09-b17d-34c056a382b9)
