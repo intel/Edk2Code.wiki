@@ -12,11 +12,11 @@ This commands are only accessible using the [command palette](https://code.visua
 ### EDK2: Open library
 Will show a list of all the libraries compiled.
 
-![OpenLibrary](https://github.com/intel/Edk2Code/assets/62723455/1d66de14-5ddc-4e31-a5f5-1b3259505d58)
+![Open library](https://github.com/intel/Edk2Code/assets/62723455/396d9432-4cc8-4a11-ac76-c307b3409534)
+
 
 ### EDK2: Open Module
 Will show a list of all the modules compiled.
-
 
 
 ### EDK2: Rebuild index database
