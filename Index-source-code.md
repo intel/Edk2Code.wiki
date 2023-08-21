@@ -78,3 +78,14 @@ After parsing is completed, some files will be created in your base folder.
 This is a list of all your the files in your source that were not used during compilation. The generation of this file can be disabled in the extension settings. This file is used by VSCODE to ignore unused files. You can toggle the use of .ignore file in search:
 
 ![Search ignore](https://github.com/intel/Edk2Code/assets/62723455/d0485a5e-d53e-4a09-b17d-34c056a382b9)
+
+## compile_commands.json
+This is the [compilation database](https://clang.llvm.org/docs/JSONCompilationDatabase.html) generated during build process. You can setup your [C/C++ VSCODE plugging](https://code.visualstudio.com/docs/cpp/faq-cpp#_how-do-i-get-intellisense-to-work-correctly) to use this compilation database to get better C parsing.
+
+You can setup your compile commands as `${workspaceFolder}\compile_commands.json` as:
+
+![Compile commands](https://github.com/intel/Edk2Code/assets/62723455/a7dc63af-8e8e-4165-8f46-7369f61d11e9)
+
+## cscope.files
+This is the list of all your files used in compilation. This file is used by [Cscope](https://cscope.sourceforge.net) to help provide C definitions.
+
