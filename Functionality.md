@@ -2,9 +2,7 @@
 ## Status bar
 When you open a file in the editor, you will see in the status bar a warning if the file you are looking has been compiled or not:
 
-![image](https://github.com/intel/Edk2Code/assets/62723455/6eb1bd71-0614-4157-894e-3e3d471166a7)
-
-![image](https://github.com/intel/Edk2Code/assets/62723455/32e9f8c3-d819-43b6-9c45-4b4eab10900e)
+![BaseDebugPrintErrorLevelLib inf_-_x_-_Visual_Studi_VK3wggUQTa](https://github.com/intel/Edk2Code/assets/62723455/893be801-0977-48cc-98b3-1f119d9f7679)
 
 The following commands are expected to work only on files that have been used in compilation.
 
