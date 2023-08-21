@@ -10,3 +10,6 @@ Content:
 
 # Limitations
 Currently the extension has just been tested on windows environments.
+
+# Requirements
+Visual studio code `^1.77.0`
