@@ -1,4 +1,7 @@
 # Interface
+
+Before you start testing the functionality of the extension, please index your source code using one of the two [index methods](https://github.com/intel/Edk2Code/wiki/Index-source-code).
+
 ## Status bar
 When you open a file in the editor, you will see in the status bar a warning if the file you are looking has been compiled or not:
 
