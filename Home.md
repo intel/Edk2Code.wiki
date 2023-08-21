@@ -6,6 +6,7 @@ Content:
 
 - [Index source code](https://github.com/intel/Edk2Code/wiki/Index-source-code)
 - [Functionality](https://github.com/intel/Edk2Code/wiki/Functionality)
+- [Settings](https://github.com/intel/Edk2Code/wiki/Settings)
 
 # Limitations
 Currently the extension has just been tested on windows environments.
