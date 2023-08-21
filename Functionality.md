@@ -2,7 +2,7 @@
 ## Status bar
 When you open a file in the editor, you will see in the status bar a warning if the file you are looking has been compiled or not:
 
-![BaseDebugPrintErrorLevelLib inf_-_x_-_Visual_Studi_VK3wggUQTa](https://github.com/intel/Edk2Code/assets/62723455/893be801-0977-48cc-98b3-1f119d9f7679)
+![Status bar](https://github.com/intel/Edk2Code/assets/62723455/893be801-0977-48cc-98b3-1f119d9f7679)
 
 The following commands are expected to work only on files that have been used in compilation.
 
@@ -12,11 +12,17 @@ This commands are only accessible using the [command palette](https://code.visua
 ### EDK2: Open library
 Will show a list of all the libraries compiled.
 
+![OpenLibrary](https://github.com/intel/Edk2Code/assets/62723455/1d66de14-5ddc-4e31-a5f5-1b3259505d58)
+
 ### EDK2: Open Module
 Will show a list of all the modules compiled.
 
+
+
 ### EDK2: Rebuild index database
 This will clean up the current source index and will create a new one. [See](https://github.com/intel/Edk2Code/wiki/Index-source-code).
+
+
 
 ### EDK2: Reload index database
 This will use the previous index configuration and re index the files.
@@ -39,25 +45,26 @@ After you source code has been indexed you will see some of the features of usin
 
 ### Outline tree
 
-![image](https://github.com/intel/Edk2Code/assets/62723455/adfa0eb8-a557-42c1-91c9-3432702bdd2d)
+![Outline](https://github.com/intel/Edk2Code/assets/62723455/28d40b2d-8c80-4243-a85d-6cd9fb94cb1a)
 
 ### Source goto definition
 Right click on a source file name and then select `Go To Definition` (F12)
 
-![image](https://github.com/intel/Edk2Code/assets/62723455/2c56a8fe-7dfa-4402-a925-be153362bb38)
+![Go to Definition](https://github.com/intel/Edk2Code/assets/62723455/5e12a914-cbac-4512-971a-554c589f6e42)
 
 This will open the source file selected. This also works for `LibraryClasses`, `Pcd` and `Packages`
 
 ### LibraryClasses Auto completion
 Start typing on the `LibraryClasses` section will show suggestions of libraries that can be included in that INF file:
-![image](https://github.com/intel/Edk2Code/assets/62723455/f3db3e07-8af8-476b-a147-49ccee8f1a58)
+
+![Auto complete](https://github.com/intel/Edk2Code/assets/62723455/4fb165cf-9f0a-4903-b14c-12bf05dd374e)
 
 This suggestions are based on DEC files in `Packages` section.
 
 ### Goto DSC Declaration
 Right click on an anywhere in an INF file and select `EDK2: Goto DSC Declaration`
 
-![image](https://github.com/intel/Edk2Code/assets/62723455/48366cd8-cc2f-4a74-b433-80cf6d75cd9c)
+![Go to DSC](https://github.com/intel/Edk2Code/assets/62723455/933014af-6f40-4349-9606-93030a4fe359)
 
 This will open the DSC file where this INF file was declared.
 
@@ -68,7 +75,7 @@ If the INF file is a library, right click and select `EDK2: Show Library usage`:
 
 This will show what modules are using your library:
 
-![image](https://github.com/intel/Edk2Code/assets/62723455/7cf0e79d-f058-4236-9b58-53fcf8391fc2)
+![Library usage](https://github.com/intel/Edk2Code/assets/62723455/9019f46a-b6ad-49d4-bec8-e7cd3d3ed133)
 
 ### Show library tree
 
@@ -93,13 +100,10 @@ After you select a module, you will see the selected library tree dependency:
 [See](https://github.com/intel/Edk2Code/wiki/Functionality#outline-tree)
 
 ### Variable defines resolution
-DSC files will dimm source that hasn't been compiled based on DEFINES:
+DSC files will dimm source that hasn't been compiled based on DEFINES.
+You can see the value of the defines if you hover your mouse over.
 
-![image](https://github.com/intel/Edk2Code/assets/62723455/96b2017d-cd79-4b45-b15c-1cd9b75837b4)
-
-You can see the value of the defines if you hover your mouse over:
-
-![image](https://github.com/intel/Edk2Code/assets/62723455/e160cf70-f650-4754-8939-e510aeed14f3)
+![Variable resolution](https://github.com/intel/Edk2Code/assets/62723455/e0c8d40f-9ae8-404a-9ca9-d799744bf8b5)
 
 ### Unused libraries
 You will see dimmed library definitions if those libraries were not found to be use by any module:
