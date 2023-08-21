@@ -45,7 +45,8 @@ After you source code has been indexed you will see some of the features of usin
 
 ### Outline tree
 
-![Outline](https://github.com/intel/Edk2Code/assets/62723455/28d40b2d-8c80-4243-a85d-6cd9fb94cb1a)
+![Outline tree](https://github.com/intel/Edk2Code/assets/62723455/845fe6b2-71a3-47bf-93cb-1b0d3ac48051)
+
 
 ### Source goto definition
 Right click on a source file name and then select `Go To Definition` (F12)
