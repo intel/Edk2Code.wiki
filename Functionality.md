@@ -47,13 +47,16 @@ After you source code has been indexed you will see some of the features of usin
 
 ![Outline tree](https://github.com/intel/Edk2Code/assets/62723455/845fe6b2-71a3-47bf-93cb-1b0d3ac48051)
 
-
 ### Source goto definition
 Right click on a source file name and then select `Go To Definition` (F12)
 
 ![Go to Definition](https://github.com/intel/Edk2Code/assets/62723455/5e12a914-cbac-4512-971a-554c589f6e42)
 
-This will open the source file selected. This also works for `LibraryClasses`, `Pcd` and `Packages`
+This will open the source file selected. This also works for `LibraryClasses`, `Pcd` and `Packages`:
+
+![Goto Library](https://github.com/intel/Edk2Code/assets/62723455/278457ce-dea6-4235-a624-a3f856e4588c)
+
+The results shown are based on your DSC parsing.
 
 ### LibraryClasses Auto completion
 Start typing on the `LibraryClasses` section will show suggestions of libraries that can be included in that INF file:
