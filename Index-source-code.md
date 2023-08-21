@@ -44,7 +44,7 @@ When process is completed you will see ready message in VSCODE status bar:
 
 # Parse DSC file
 
-This method allows you to index your source code without compiling it. However, it requires more configuration.
+Use this Index method only if for some reason you are not able to use the [Build folder method](https://github.com/intel/Edk2Code/wiki/Index-source-code#build-folder). This method allows you to index your source code without compiling it. However, it requires more configuration.
 
 Execute command `EDK2: Rebuild index database`:
 
