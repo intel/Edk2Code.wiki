@@ -12,4 +12,4 @@ Content:
 Currently the extension has just been tested on windows environments.
 
 # Requirements
-(Visual Studio Code)[https://code.visualstudio.com/download] `^1.77.0`
+[Visual Studio Code](https://code.visualstudio.com/download) `^1.77.0`
