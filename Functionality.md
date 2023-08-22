@@ -110,6 +110,9 @@ After you select a module, you will see the selected library tree dependency:
 DSC files will dimm source that hasn't been compiled based on DEFINES.
 You can see the value of the defines if you hover your mouse over.
 
+This also works with `PCD` values
+
+
 ![Variable resolution](https://github.com/intel/Edk2Code/assets/62723455/e0c8d40f-9ae8-404a-9ca9-d799744bf8b5)
 
 ### Unused libraries
