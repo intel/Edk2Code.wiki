@@ -12,4 +12,10 @@ Content:
 Currently the extension has just been tested on windows environments.
 
 # Requirements
-[Visual Studio Code](https://code.visualstudio.com/download) `^1.77.0`
+#### [Visual Studio Code](https://code.visualstudio.com/download) `^1.77.0`
+#### Cscope
+Cscope is used for some C related functionality of the extension. On windows systems the cscope comes already included in the extension.
+
+For linux systems you need to install cscope manually.
+
+Ubuntu installation example: `sudo apt install cscope`
