@@ -91,4 +91,6 @@ You can setup your compile commands as `${workspaceFolder}\compile_commands.json
 
 ## cscope.files
 This is the list of all your files used in compilation. This file is used by [Cscope](https://cscope.sourceforge.net) to help provide C definitions.
+EDK2 Files not included in `cscope.files` will show a warning message in status bar indicating that are `not used in current context`.
 
+`cscope.files` will be generated based on your build folder or inffered from your selected DSC file; it depends on the [index method](https://github.com/intel/Edk2Code/wiki/Index-source-code) you selected.
