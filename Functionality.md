@@ -116,11 +116,12 @@ This also works with `PCD` values
 ![Variable resolution](https://github.com/intel/Edk2Code/assets/62723455/e0c8d40f-9ae8-404a-9ca9-d799744bf8b5)
 
 ### Unused libraries
-You will see dimmed library definitions if those libraries were not found to be use by any module:
+You will see dimmed library definitions if those libraries were not found to be use by any module on your compilation or DSC file:
 
 ![image](https://github.com/intel/Edk2Code/assets/62723455/f7abbd1d-3836-42b8-8960-6dcd281ac5c9)
 
-In this example TimerLib was not used by any module during the compilation
+In this example TimerLib was not used by any module during the compilation.
+
 
 ### Goto Definition
 Right click on a file path and select `Go to Definition` (F12) to open that file.
