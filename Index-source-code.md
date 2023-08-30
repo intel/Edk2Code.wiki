@@ -89,6 +89,36 @@ You can setup your compile commands as `${workspaceFolder}\compile_commands.json
 
 ![Compile commands](https://github.com/intel/Edk2Code/assets/62723455/a7dc63af-8e8e-4165-8f46-7369f61d11e9)
 
+After configured, you should see in your `.vscode` folder of your workspace a file called `c_cpp_properties.json` like this:
+
+``` json
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "windowsSdkVersion": "10.0.19041.0",
+            "compilerPath": "cl.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-msvc-x64",
+            "browse": {
+                "databaseFilename": ""
+            },
+            "compileCommands": "${workspaceFolder}\\compile_commands.json"
+        }
+    ],
+    "version": 4
+}
+```
+
 ## cscope.files
 This is the list of all your files used in compilation. This file is used by [Cscope](https://cscope.sourceforge.net) to help provide C definitions.
 EDK2 Files not included in `cscope.files` will show a warning message in status bar indicating that are `not used in current context`.
