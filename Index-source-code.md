@@ -6,12 +6,15 @@ Build folder is the preferred way to parse your project. This is because it will
 
 # Build folder
 
+This method requires two steps. First you need to compile your project and then rebuild the Edk2Code index.
+
 ## 1 Enable compile information in your build
-First you need to have your project build using the build report and `-Y COMPILE_INFO`. You can check more information about EDK build process [here](https://github.com/tianocore/tianocore.github.io/wiki/Windows-systems#build)
+First you need to have your project build using the build report and `-y BuildReport.log -Y COMPILE_INFO`. You can check more information about EDK build process [here](https://github.com/tianocore/tianocore.github.io/wiki/Windows-systems#build).
+> `-y BuildReport.log -Y COMPILE_INFO` its optional but recommended as it enables more functionality in the extension.
 
 For example, if you want to build `EmulatorPkg` from EDK2 source, your build command will look like this:
 
-`build -p EmulatorPkg\EmulatorPkg.dsc -t VS2019 -a IA32 -Y COMPILE_INFO -y BuildReport.log`
+`build -p EmulatorPkg\EmulatorPkg.dsc -t VS2019 -a IA32 -y BuildReport.log -Y COMPILE_INFO`
 
 This will generate [compile information](https://github.com/tianocore/edk2/commit/4ad7ea9c842289aed6ed519f9fce33cf37cfc2a9) in your build folder.
 
@@ -44,6 +47,8 @@ Once a compilation is selected you will see a window with progress of the indexa
 When process is completed you will see ready message in VSCODE status bar:
 
 ![image](https://github.com/intel/Edk2Code/assets/62723455/c9d6feac-e201-4df9-8901-59ed40641948)
+
+After Index has been created you can [enable the `Compile commands`](https://github.com/intel/Edk2Code/wiki/Index-source-code#compile_commandsjson) settings of your C/C++ Extension 
 
 # Parse DSC file
 
