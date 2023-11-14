@@ -1,12 +1,18 @@
-The extension supports two ways to parse your project. You only need to use one of these options:
-- [Build folder](https://github.com/intel/Edk2Code/wiki/Index-source-code#build-folder) (preferred)
-- [Parse DSC file](https://github.com/intel/Edk2Code/wiki/Index-source-code#parse-dsc-file)
+# Quick start
+Most of the extension functionality will work out of the box on any given EDK project. However it will have the full set of features enabled when the source code its compiled and the Index database is loaded.
 
-Build folder is the preferred way to parse your project. This is because it will get all the information required directly from your build folder.
+## Rebuild Index Database
+Once you source code its compiled you create your workspace index with the following command from the [command palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette):
 
-# Build folder
+```
+> EDK2: Rebuild index database
+```
 
-First you need to have your project build using the build report and `-Y COMPILE_INFO`. You can check more information about EDK build process [here](https://github.com/tianocore/tianocore.github.io/wiki/Windows-systems#build)
+## Enable compile information
+
+You can use the [compile information](https://github.com/tianocore/edk2/commit/4ad7ea9c842289aed6ed519f9fce33cf37cfc2a9) build feature from EDK2 to provide more build information to the extension. This is optional but recommended
+
+To enable the compile information you need to enable the [build report flag](https://tianocore-docs.github.io/edk2-BuildSpecification/release-1.28/13_build_reports/#13-build-reports) in the EDK2 `build` command and set `-Y COMPILE_INFO`. You can check more information about EDK build process [here](https://github.com/tianocore/tianocore.github.io/wiki/Windows-systems#build)
 
 For example, if you want to build `EmulatorPkg` from EDK2 source, your build command will look like this:
 
@@ -42,37 +48,10 @@ When process is completed you will see ready message in VSCODE status bar:
 
 ![image](https://github.com/intel/Edk2Code/assets/62723455/c9d6feac-e201-4df9-8901-59ed40641948)
 
-# Parse DSC file
-
-Use this Index method only if for some reason you are not able to use the [Build folder method](https://github.com/intel/Edk2Code/wiki/Index-source-code#build-folder). This method allows you to index your source code without compiling it. However, it requires more configuration.
-
-Execute command `EDK2: Rebuild index database`:
-
-![image](https://github.com/intel/Edk2Code/assets/62723455/a4ca4469-7092-4bb8-8c3a-70b28307d456)
-
-And select `Reload from DSC file`:
-
-![image](https://github.com/intel/Edk2Code/assets/62723455/fecb5af4-649f-43d4-a93e-861a524f87fa)
-
-Then select your main DSC file. After DSC file is parsed, you will see a window with the missing DEFINES. You need to populate as much as you can to get acurate results:
-
-![image](https://github.com/intel/Edk2Code/assets/62723455/3006be05-3477-45cb-809e-59c4d232a32c)
-
-You can click the names of the definitions to see a search query and get examples on where the definition was used.
-
-You also could see some defines used in paths like:
-
-![image](https://github.com/intel/Edk2Code/assets/62723455/76a3306f-8afb-47e1-89d4-e05ddb934c7c)
-
-Here you need to select a path in the select box so see some examples of the possible values of the missing definition:
-
-![image](https://github.com/intel/Edk2Code/assets/62723455/8fefab49-f056-46c9-920c-7e73e52ebf86)
-
-Once you populate the DEFINE list, you can press ![image](https://github.com/intel/Edk2Code/assets/62723455/059a5a79-4d81-4e62-8380-514f9e00e8b7) button to parser the DSC file again. This time other missing definitions can appear. Continue with this until you are happy with the number of missing definitions. Then click ![image](https://github.com/intel/Edk2Code/assets/62723455/1278ba1e-2dbd-4699-8e7b-a6dd31553895) button and the full code indexing will start.
 
 # Files produced after parsing
 
-After parsing is completed, some files will be created in your base folder.
+After parsing is completed, some files will be created in `.edkCode` folder on your workspace.
 
 ## .ignore
 This is a list of all your the files in your source that were not used during compilation. The generation of this file can be disabled in the extension settings. This file is used by VSCODE to ignore unused files. You can toggle the use of .ignore file in search:
@@ -85,6 +64,8 @@ This is the [compilation database](https://clang.llvm.org/docs/JSONCompilationDa
 You can setup your compile commands as `${workspaceFolder}\compile_commands.json` as:
 
 ![Compile commands](https://github.com/intel/Edk2Code/assets/62723455/a7dc63af-8e8e-4165-8f46-7369f61d11e9)
+
+The EDK2Code extension will detect if `compile_commands.json` exists and will prompt the user to update the configuration
 
 ## cscope.files
 This is the list of all your files used in compilation. This file is used by [Cscope](https://cscope.sourceforge.net) to help provide C definitions.

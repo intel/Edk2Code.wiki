@@ -1,4 +1,19 @@
-Before you start testing the functionality of the extension, please index your source code using one of the two [index methods](https://github.com/intel/Edk2Code/wiki/Index-source-code).
+Before you start testing the functionality of the extension, please index [source code](https://github.com/intel/Edk2Code/wiki/Index-source-code).
+
+# Configuration
+You can check your workspace configuration with command:
+
+```
+> EDK2: Workspace configuration (UI)
+```
+
+This configuration will be automatically populated after you indexed your [source code](https://github.com/intel/Edk2Code/wiki/Index-source-code). 
+
+- **DSC relative path** Are the main `DSC` files for your workspace
+- **Build Defines** Build defines that were injected in your EDK2 build command
+- **Package paths** are the paths set for the EDK2 Build command.
+
+You can manually change this configuration. After any manual modification the user will be prompted to rescan the Index.
 
 # Interface
 
@@ -25,19 +40,12 @@ Will show a list of all the modules compiled.
 ### EDK2: Rebuild index database
 This will clean up the current source index and will create a new one. [See](https://github.com/intel/Edk2Code/wiki/Index-source-code).
 
-
-
-### EDK2: Reload index database
-This will use the previous index configuration and re index the files.
-
-### EDK2: Save build configuration file
-Will save a json file with the current configuration used to load the source index. Use this if you are switching between compilations and you don't want to reconfigure the extension each time.
-
-### EDK2: Load build configuration file
-Loads index configuration files generated with `EDK2: Save build configuration file`
+### EDK2: Rescan index database
+This will use the previous index configuration and will recreate the index without changing the workspace settings
 
 # EDK2 language support
 After you source code has been indexed you will see some of the features of using Edk2Code extension
+
 > **⚠ IMPORTANT** Before continuing please index your code following this [instructions](https://github.com/intel/Edk2Code/wiki/Index-source-code) 
 
 
@@ -84,20 +92,6 @@ This will show what modules are using your library:
 
 ![Library usage](https://github.com/intel/Edk2Code/assets/62723455/9019f46a-b6ad-49d4-bec8-e7cd3d3ed133)
 
-### Show library tree
-
-If the selected INF is a library, right click and select `EDK: Show Library tree`:
-
-![image](https://github.com/intel/Edk2Code/assets/62723455/6cbbbd7a-da49-4e3d-8053-76524410824c)
-
-You will see a list of modules using that library:
-
-![image](https://github.com/intel/Edk2Code/assets/62723455/6b5f404e-29b3-4187-a054-c43606f9458c)
-
-After you select a module, you will see the selected library tree dependency:
-
-![image](https://github.com/intel/Edk2Code/assets/62723455/ea645f0d-033d-41ce-a32a-5b11083b1757)
-
 ## DSC Files
 
 ### Syntax highlight
@@ -107,20 +101,13 @@ After you select a module, you will see the selected library tree dependency:
 [See](https://github.com/intel/Edk2Code/wiki/Functionality#outline-tree)
 
 ### Variable defines resolution
-DSC files will dimm source that hasn't been compiled based on DEFINES.
+DSC files will dim source that hasn't been compiled based on DEFINES.
 You can see the value of the defines if you hover your mouse over.
 
 This also works with `PCD` values
 
-
 ![Variable resolution](https://github.com/intel/Edk2Code/assets/62723455/e0c8d40f-9ae8-404a-9ca9-d799744bf8b5)
 
-### Unused libraries
-You will see dimmed library definitions if those libraries were not found to be use by any module:
-
-![image](https://github.com/intel/Edk2Code/assets/62723455/f7abbd1d-3836-42b8-8960-6dcd281ac5c9)
-
-In this example TimerLib was not used by any module during the compilation
 
 ### Goto Definition
 Right click on a file path and select `Go to Definition` (F12) to open that file.
