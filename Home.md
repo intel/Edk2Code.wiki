@@ -17,4 +17,4 @@ For linux systems you need to install cscope manually.
 
 Ubuntu installation example: `sudo apt install cscope`
 
-Additionally, you can use the setting `edk2code.cscopeOverwritePath` to point cscope to your preferred installation path.
+Additionally, you can use the vscode setting `edk2code.cscopeOverwritePath` to point cscope to your preferred installation path.
