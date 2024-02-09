@@ -7,6 +7,9 @@ Once you source code its compiled you create your workspace index with the follo
 ```
 > EDK2: Rebuild index database
 ```
+Vscode will ask you to select your build directory. After that it will detect the compilations inside your build directory, you can chose a single or multiple compilations to be loaded in your index:
+
+![rebuildIndex](https://github.com/intel/Edk2Code/assets/62723455/fd0b5143-0d4e-4970-98a9-b3cfcf09f433)
 
 ## Enable compile information
 
@@ -23,31 +26,6 @@ This will generate [compile information](https://github.com/tianocore/edk2/commi
 `-Y COMPILE_INFO -y BuildReport.log` will add to your build folder the `CompileInfo` folder:
 
 `x:\Edk2\Build\EmulatorIA32\DEBUG_VS2019\CompileInfo`
-
-Once your project is compiled you can start to index your source with command `EDK2: Rebuild index database`:
-
-![image](https://github.com/intel/Edk2Code/assets/62723455/a4ca4469-7092-4bb8-8c3a-70b28307d456)
-
-then select `Reload from BUILD data`:
-
-![image](https://github.com/intel/Edk2Code/assets/62723455/a711a6fc-7a02-4531-ba35-740c90dabd0f)
-
-Select your `Build` folder and then select the compilation you want to index:
-
-`x:\Edk2\Build`
-
-![image](https://github.com/intel/Edk2Code/assets/62723455/c34f1ce0-338b-4960-8ec4-6843a9a14ae7)
-
-In previous image for example there are two compilations for EmulatorIA32 (VS2019 and VS2015).
-
-Once a compilation is selected you will see a window with progress of the indexation:
-
-![image](https://github.com/intel/Edk2Code/assets/62723455/00ee9808-e797-4b50-ab9d-97c6c735d1b7)
-
-When process is completed you will see ready message in VSCODE status bar:
-
-![image](https://github.com/intel/Edk2Code/assets/62723455/c9d6feac-e201-4df9-8901-59ed40641948)
-
 
 # Files produced after parsing
 
