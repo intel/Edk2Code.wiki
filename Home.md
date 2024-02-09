@@ -16,3 +16,5 @@ Cscope is used for some C related functionality of the extension. On windows sys
 For linux systems you need to install cscope manually.
 
 Ubuntu installation example: `sudo apt install cscope`
+
+Additionally, you can use the setting `edk2code.cscopeOverwritePath` to point cscope to your preferred installation path.
