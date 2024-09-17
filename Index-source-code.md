@@ -39,7 +39,8 @@ This is a list of all your the files in your source that were not used during co
 ## compile_commands.json
 This is the [compilation database](https://clang.llvm.org/docs/JSONCompilationDatabase.html) generated during build process. You can setup your [C/C++ VSCODE plugging](https://code.visualstudio.com/docs/cpp/faq-cpp#_how-do-i-get-intellisense-to-work-correctly) to use this compilation database to get better C parsing.
 
-To setup compile commands in your workspace, open `C/C++: edit configurations (UI)` in command pallete and set the path for `${workspaceFolder}\.edkCode\compile_commands.json` as shown in the following image:
+To setup compile commands in your workspace, open `C/C++: edit configurations (UI)` in command palette. Under "Advance Settings" look for "Compile commands" property. Set the path for `${workspaceFolder}\.edkCode\compile_commands.json` as shown in the following image:
+
 
 ![Compile commands](https://github.com/intel/Edk2Code/assets/62723455/b7e65859-f1ce-4409-badf-7efd5b6b96c2)
 
